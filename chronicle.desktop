@@ -1,0 +1,14 @@
+[Desktop Entry]
+Type=Application
+Name=Chronicle
+Comment=Explore your history timeline and memory map
+Exec=/usr/bin/python3 "/run/media/mostak/Home/Development/Memory-Map/scripts/launch.py"
+Icon=/run/media/mostak/Home/Development/Memory-Map/chronicle.svg
+Terminal=false
+Categories=Education;History;
+StartupNotify=false
+Actions=Stop;
+
+[Desktop Action Stop]
+Name=Stop Chronicle
+Exec=/usr/bin/python3 "/run/media/mostak/Home/Development/Memory-Map/scripts/launch.py" --stop

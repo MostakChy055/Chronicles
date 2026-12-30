@@ -1,0 +1,8 @@
+chronicle.db
+chronicle.db-journal
+__pycache__/
+/target/
+/data/
+.env
+
+/.runtime/
