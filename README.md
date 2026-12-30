@@ -27,7 +27,14 @@ Without Docker, create a PostgreSQL database and set `DATABASE_URL` to its conne
 ## Data and backups
 
 Event data and image metadata are in PostgreSQL. Image files are in `data/images` (or `CHRONICLE_IMAGES`). Back up **both** together; stopping the application and making a PostgreSQL backup with `pg_dump` and a copy of the image directory is the simplest way to get a matching backup. Test restores before relying on a backup. Do not delete the Docker volume if you want to keep the database. Images left behind after a crash between filesystem and database operations may need manual cleanup.
-
 The old Python/SQLite prototype and `chronicle.db` are not used by the Rust server. The user confirmed there was no personal SQLite data to migrate; the old files have not been deleted.
 
 See [technical documentation](docs/technical-documentation.md) for the architecture and limitations and [planned changes](docs/agreed-changes.md) for the status of the agreed work.
+
+
+## UI
+<img width="1797" height="1009" alt="image" src="https://github.com/user-attachments/assets/386e3b2b-cfde-4711-a8ef-cec03b18cc03" />
+<img width="1797" height="1009" alt="image" src="https://github.com/user-attachments/assets/bad23e6c-1f66-4921-b85a-80f872a5eae7" />
+
+
+
